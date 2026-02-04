@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	  <TargetFrameworks>net8.0-windows10.0.19041.0;net10.0-windows10.0.19041.0</TargetFrameworks>
+	  <TargetPlatformVersion>10.0.19041.0</TargetPlatformVersion>
+	  <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+	  <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+
+	  <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+	  <Authors>Ssemakula Mukiibi</Authors>
+	  <Company>Czemi</Company>
+	  <Description>Excel Read/Write methods</Description>
+	  <Copyright>Copyright (c) 2026 Ssemakula Mukiibi</Copyright>
+	  <PackageReadmeFile>README.md</PackageReadmeFile>
+	  <PackageLicenseExpression>MIT</PackageLicenseExpression>
+	  <PackageTags>Excel DataGridView DataTable</PackageTags>
+	  <Version>1.0.2</Version>
+	  <PackageReleaseNotes>Cleaning dependencies</PackageReleaseNotes>
+	  
+     <Nullable>enable</Nullable>
+     <UseWindowsForms>true</UseWindowsForms>
+     <ImplicitUsings>enable</ImplicitUsings>
+     <BaseOutputPath>C:\Learning\Builds\Czemi.GridExcel</BaseOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <PackageReference Include="Czemi.Notify" Version="1.0.2" />
+    <PackageReference Include="ExcelDataReader" Version="3.8.0" />
+    <PackageReference Include="ExcelDataReader.DataSet" Version="3.8.0" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\README.md">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+	</ItemGroup>
+
+</Project>
